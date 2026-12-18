@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A warm, parent-to-parent hub helping families navigate life beyond the NICU.">
+  <title>Little Fighters Medical Resource | Beyond the NICU</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          cream: '#FAF8F3',
+          sage: { light: '#E9EFE7', DEFAULT: '#8FA38A', dark: '#6F826A' },
+          slatebrand: { light: '#E8EFF3', DEFAULT: '#466272', dark: '#334854' },
+          warmborder: '#E5DFD3'
+        },
+        fontFamily: { heading: ['Quicksand', 'sans-serif'], sans: ['Inter', 'sans-serif'] }
+      }}
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #FAF8F3; color: #466272; }
+    .stitch-badge { box-shadow: inset 0 0 0 2px rgba(255,255,255,.55); border: 1.5px dashed rgba(255,255,255,.85); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur-md border-b border-warmborder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group" aria-label="Little Fighters Medical Resource home">
+        <div class="w-12 h-12 rounded-2xl bg-sage-light border border-sage/30 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform" aria-hidden="true">
+          <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="22" y="8" width="20" height="44" rx="6" fill="#8FA38A"/><rect x="10" y="20" width="44" height="20" rx="6" fill="#8FA38A"/>
+            <ellipse cx="30" cy="31" rx="6.5" ry="9" transform="rotate(-12 30 31)" fill="#FAF8F3"/>
+            <circle cx="24" cy="19" r="2.1" fill="#FAF8F3"/><circle cx="28.5" cy="17.2" r="2.3" fill="#FAF8F3"/><circle cx="33.5" cy="17.8" r="2" fill="#FAF8F3"/><circle cx="37.2" cy="20.2" r="1.7" fill="#FAF8F3"/>
+            <path d="M40 31C40 27.5 45 26 47.5 29.5C50 26 55 27.5 55 31C55 36.5 47.5 40.5 47.5 40.5C47.5 40.5 40 36.5 40 31Z" fill="#466272"/>
+            <path d="M16 44C16 49 23 55 36 53C46 51.5 47.5 45 47.5 40.5" stroke="#466272" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="43" r="3" fill="#466272"/>
+          </svg>
+        </div>
+        <span class="leading-tight"><span class="block font-heading font-bold text-lg sm:text-xl text-slatebrand">Little Fighters</span><span class="block text-xs font-medium text-sage-dark tracking-wide uppercase">Medical Resource</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slatebrand/80" aria-label="Main navigation">
+        <a href="#resources" class="hover:text-slatebrand transition-colors">Resources</a><a href="#about" class="hover:text-slatebrand transition-colors">Our Journey</a>
+      </nav>
+      <span class="inline-flex items-center gap-2 bg-sage-light border border-sage/30 text-sage-dark px-4 py-2 rounded-full text-xs sm:text-sm font-semibold"><span class="w-2 h-2 rounded-full bg-sage-dark animate-pulse" aria-hidden="true"></span>Coming Soon</span>
+    </div>
+  </header>
+
+  <section id="top" class="relative overflow-hidden py-12 sm:py-16 lg:py-20 border-b border-warmborder bg-gradient-to-b from-cream via-cream to-sage-light/30">
+    <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-sage/10 blur-3xl pointer-events-none" aria-hidden="true"></div><div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-slatebrand/5 blur-3xl pointer-events-none" aria-hidden="true"></div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
+      <div class="inline-block bg-sage text-white px-5 py-1.5 rounded-full text-xs sm:text-sm font-heading font-semibold tracking-wide mb-6 stitch-badge shadow-sm">Helping families navigate life beyond the NICU.</div>
+      <h1 class="font-heading font-bold text-3xl sm:text-5xl text-slatebrand leading-tight mb-5">Little Fighters <span class="text-sage-dark">Medical Resource</span></h1>
+      <p class="text-base sm:text-lg text-slatebrand/80 max-w-2xl mx-auto leading-relaxed mb-8">A warm, parent-to-parent hub built from firsthand experience. This space is currently being prepared with educational videos, checklists, and trusted guides I wish I had while learning on my own.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10">
+        <a href="#resources" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slatebrand hover:bg-slatebrand-dark text-white px-7 py-3.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all active:scale-95">Explore What’s Coming<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+        <a href="#about" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-sage-light text-slatebrand border border-warmborder px-7 py-3.5 rounded-full font-semibold shadow-sm transition-all">Our Journey</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 max-w-3xl mx-auto pt-4">
+        <button type="button" data-category="G-Tube Education" class="category-card"><span class="category-icon bg-sage/20 text-sage-dark">＋</span><span>G-Tube<br>Education</span></button>
+        <button type="button" data-category="Trach Education" class="category-card"><span class="category-icon bg-slatebrand/15 text-slatebrand">♡</span><span>Trach<br>Education</span></button>
+        <button type="button" data-category="Ventilator Support" class="category-card"><span class="category-icon bg-sage/20 text-sage-dark">⌁</span><span>Ventilator<br>Support</span></button>
+        <button type="button" data-category="NICU to Home" class="category-card"><span class="category-icon bg-slatebrand/15 text-slatebrand">⌂</span><span>NICU to<br>Home</span></button>
+        <button type="button" data-category="Parent Support" class="category-card col-span-2 sm:col-span-1"><span class="category-icon bg-sage/20 text-sage-dark">♥</span><span>Parent<br>Support</span></button>
+      </div>
+    </div>
+  </section>
+
+  <main id="resources" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6"><div><h2 class="font-heading font-bold text-2xl sm:text-3xl text-slatebrand">Resource Library</h2><p class="text-sm text-slatebrand/70 mt-1">Browse the upcoming categories below—new resources will be added here soon.</p></div></div>
+    <div id="categoryBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-8" aria-label="Resource categories"></div>
+    <div class="text-center py-16 sm:py-20 px-6 bg-white rounded-3xl border border-warmborder border-dashed shadow-sm">
+      <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-sage-light border border-sage/30 flex items-center justify-center text-sage-dark" aria-hidden="true"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div>
+      <div class="inline-block bg-sage/15 text-sage-dark px-4 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-3">Website in Progress</div>
+      <h3 id="comingSoonTitle" class="font-heading font-bold text-2xl text-slatebrand mb-3">Resources Coming Soon</h3>
+      <p class="text-sm sm:text-base text-slatebrand/75 max-w-xl mx-auto leading-relaxed">Thank you for stopping by! I’m currently putting together educational videos, checklists, and helpful links to share here. Check back soon as new resources are uploaded.</p>
+    </div>
+  </main>
+
+  <footer id="about" class="bg-white border-t border-warmborder mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"></path></svg>About Our Journey</div>
+          <h2 class="font-heading font-bold text-2xl text-slatebrand mb-3">Built with love from one NICU family to another.</h2>
+          <p class="text-sm sm:text-base text-slatebrand/80 leading-relaxed max-w-2xl">Bringing a medically complex little fighter home from the NICU can feel overwhelming. I created <strong>Little Fighters Medical Resource</strong> as a comforting space to share the educational videos, supply checklists, and practical tips I’ve learned along the way—everything I wish I had in one place when I was learning on my own.</p>
+        </div>
+        <aside class="bg-cream rounded-2xl p-5 border border-warmborder"><h3 class="flex items-center gap-2 font-heading font-bold text-sm text-slatebrand mb-2"><svg class="w-5 h-5 text-sage-dark shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>A Gentle Note</h3><p class="text-xs text-slatebrand/75 leading-relaxed">This website shares peer-to-peer educational content, personal experiences, and helpful resources. It is <strong>not formal medical advice</strong>. Always consult your child’s care team, physician, or home health nurse for specific medical guidance and emergencies.</p></aside>
+      </div>
+      <div class="border-t border-warmborder mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slatebrand/60"><p>© <span id="currentYear"></span> Little Fighters Medical Resource. Helping families navigate life beyond the NICU.</p><p>Website in progress — more resources coming soon.</p></div>
+    </div>
+  </footer>
+  <style>
+    .category-card { display:flex; flex-direction:column; align-items:center; gap:.5rem; padding:.75rem; border-radius:1rem; background:rgba(255,255,255,.8); border:1px solid rgba(229,223,211,.8); color:#466272; font-size:.75rem; line-height:1rem; font-weight:600; transition:all .2s; }
+    .category-card:hover { background:#fff; border-color:#8FA38A; }
+    .category-icon { display:flex; align-items:center; justify-content:center; width:2.75rem; height:2.75rem; border-radius:9999px; font-size:1.5rem; transition:transform .2s; }
+    .category-card:hover .category-icon { transform:scale(1.1); }
+  </style>
+  <script>
+    const CATEGORIES = ['All Resources', 'G-Tube Education', 'Trach Education', 'Ventilator Support', 'NICU to Home', 'Parent Support'];
+    let activeCategory = 'All Resources';
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+      document.querySelectorAll('[data-category]').forEach(button => button.addEventListener('click', () => selectCategory(button.dataset.category, true)));
+      renderCategoryBar();
+    });
+    function renderCategoryBar() {
+      const bar = document.getElementById('categoryBar');
+      bar.innerHTML = CATEGORIES.map(category => {
+        const active = category === activeCategory;
+        return `<button type="button" aria-pressed="${active}" class="whitespace-nowrap px-4 py-2 rounded-full text-sm font-semibold border transition-all ${active ? 'bg-sage text-white border-sage shadow-sm' : 'bg-white text-slatebrand/80 border-warmborder hover:border-sage hover:text-slatebrand'}">${category}</button>`;
+      }).join('');
+      bar.querySelectorAll('button').forEach((button, index) => button.addEventListener('click', () => selectCategory(CATEGORIES[index])));
+    }
+    function selectCategory(category, scrollToResources = false) {
+      activeCategory = category;
+      renderCategoryBar();
+      document.getElementById('comingSoonTitle').textContent = category === 'All Resources' ? 'Resources Coming Soon' : `${category} — Coming Soon`;
+      if (scrollToResources) document.getElementById('resources').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
